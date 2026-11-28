@@ -1,9 +1,265 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
 body {
-    background-color: #f3ebe2;
+    background-color: #EEE8DC;
+    
+}
+
+/* About Page */
+#about-body {
+    background-color: #89A4D2;
+}
+#about-nav img {
+    width: 200px;
+    margin-right: -50px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    transition: scale .1s ease-in;  
+    border: 2px solid #EEE8DC;
+    box-shadow: 5px 5px #EEE8DC;
+}
+#about-nav img:hover {
+    scale: 1.03;
+}
+#about-nav {
+    display: flex;
+    justify-content: space-around; 
+    margin: -8px;
+    background-color: #30364b;
+    padding: 20px;
+}
+#about-nav a {
+    text-decoration: none;
+}
+#about-nav a h1{
+    color: #EEE8DC;
+    padding: 30px;
+    background-color: #c26b5b;
+    border-radius: 20px;
+    border: 2px solid #EEE8DC;
+    width: 100%;
+    text-align: center;
+    font-family: "Playfair Display SC";
+    transition: scale .1s ease-in;
+    box-shadow: 5px 5px #EEE8DC;  
+}
+#about-nav a h1:hover {
+    background-color: #30364b;
+    scale: 1.03;
+}
+#about-nav img {
+    width: 200px;
+}
+#about-hero img{
+    width: 100%;
+    grid-column: 1/2;
+    grid-row: 1/3;
+    margin: 10px;
+    border: 2px solid #89A4D2;
+    border-radius: 10px;
+}
+#about-hero h1 {
+    grid-column: 2/3;
+    grid-row: 1/2;
+    text-align: center;
+    margin: 100px;
+    font-family: "Playfair Display SC";
+}
+#about-hero p {
+    text-align: center;
+    font-family: "Plus Jakarta Sans";
+    margin: 10px 50px 10px 50px;
+    line-height: 1.5;
+}
+#about-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    margin-top: 50px;
+    background-color: #30364b;
+    color: #EEE8DC;
+    border: 5px solid #c26b5b;
+}
+#about-sections {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin: 50px;
+}
+.about-content {
+    position: relative;
+    margin: 10px;
+    background-color: #30364b;
+    color: #EEE8DC;
+    border: 2px solid #c26b5b;
+    border-radius: 10px;
+}
+.about-content .content-images {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+    opacity: .2;
+}
+.about-content h2,
+.about-content p,
+.about-content ul {
+    position: relative;
+    z-index: 1;
+}
+.about-content h2{
+    text-align: center;
+    font-family: "Playfair Display SC";
+    text-decoration: underline;
+    font-size: 30px;
+}
+.about-content p {
+    text-align: center;
+    padding: 50px;
+    line-height: 2;
+    font-family: "Plus Jakarta Sans" ;
+
+}
+.about-content ul {
+    line-height: 2;
+    font-family: "Plus Jakarta Sans";
+}
+#connect-info a {
+    color: #EEE8DC;
+}
+#about-footer {
+    background-color: #30364b;
+}
+#connect-info {
+    font-size: 20px;
+    margin-top: 80px;
+}
+.content-images {
+    width: 100%;
+}
+/* Projects page */
+
+#projects-body {
+    background-color: #30364b;
+}
+#projects-nav img {
+    width: 200px;
+    margin-right: -50px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    transition: scale .1s ease-in;  
+    border: 2px solid #EEE8DC;
+    box-shadow: 5px 5px #c26b5b;
+}
+#projects-nav img:hover {
+    scale: 1.03;
+}
+#projects-nav {
+    display: flex;
+    justify-content: space-around; 
+    margin: -8px;
+    padding: 20px;
+}
+#projects-nav a {
+    text-decoration: none;
+}
+#projects-nav a h1{
+    color: #EEE8DC;
+    padding: 30px;
+    background-color: #30364b;
+    border-radius: 20px;
+    border: 2px solid #EEE8DC;
+    width: 100%;
+    text-align: center;
+    font-family: "Playfair Display SC";
+    transition: scale .1s ease-in;  
+    box-shadow: 5px 5px #c26b5b;
+}
+#projects-nav a h1:hover {
+    background-color: #89A4D2;
+    scale: 1.03;
+}
+#projects-hero img {
+    width: 100%;
+    border: 2px solid #EEE8DC;
+    margin-bottom: -100px;
+}
+#hero {
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    margin-bottom: -180px; 
+}
+#projects-msg {
+    grid-column: 1/2;
+    grid-row: 1/2;
+    margin: 80px;
+    text-align: center;
+    font-size: 30px;
+    font-family: "Playfair Display SC";
+    color: #EEE8DC;
+    font-style: italic;
+}
+#projects-hero {
+    grid-column: 1/3;
+    grid-row: 1/3;
+}
+.projects-content img{
+    width: 120px;
+    border: 2px solid #30364b;
+    border-radius: 10px;
+    margin: -30px;
+}
+.projects-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding: 60px;
+    color: #30364b;
+    background-color: #EEE8DC;
+    margin: 30px 10px 30px 10px;
+    border-radius: 10px;
+    font-family:"Playfair Display SC";
+    transition: scale .1s ease-in;
+    padding-bottom: 50px;
+    box-shadow: 5px 5px black;
+}
+#projects-main {
+    transition: scale .1s ease-in;
+}
+.projects-content:hover {
+    scale: 1.02;
+    text-decoration: underline;
+}
+#projects-main a{
+    text-decoration: none;
+}
+.projects-content p {
+    grid-column: 3/5;
+    font-family: "Plus Jakarta Sans";
+    line-height: 1.5;
+}
+
+/* Home Page CSS */
+
+#home-body {
+    overflow: hidden;
+}
+#title {
+    text-align: center;
+    font-family: "Playfair Display SC";
+    margin: 0px;
+    font-size: 50px;
+    font-style: italic;
+    color: #89A4D2;
+    text-shadow: 1px 1px #30364b;
+    text-decoration: underline;
 }
 #home-logo img {
     width: 200px;
-    
 }
 #home-logo {
     background-color: #c26b5b;
@@ -13,26 +269,123 @@ body {
     align-items: center;
     margin: 30px 10px;
 }
-#about-nav img {
-    width: 200px;
+#projects-box img, #resume-box img, #about-me-box img{
+    width: 100%;
+    border-radius: 20px;
+    z-index: 0;
+    height: 100%;
 }
-#about-hero img{
-    width: 200px;
+#home-content{
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+#home-content a {
+    grid-column: 2/3;
+    grid-row: 1/2;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 300px 200px 0px;
+    gap: 20px;
+    margin-top: 20px;
+}
+#projects-box {
+    grid-column: 2/3;
+    grid-row: 1/3;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    position: relative;
+    box-shadow: 5px 5px #c26b5b;
+}
+#resume-box {
+    grid-column: 1/2;
+    grid-row: 1/2;
+    border-radius: 20px;
+    position: relative;
+    box-shadow: 5px 5px #30364b;
+}
+#about-me-box {
+    grid-column: 1/2;
+    grid-row: 2/3;
+    border-radius: 20px;
+    position: relative;
+    box-shadow: 5px 5px #89A4D2;
+}
+#projects-box img {
+    grid-column: 1/4;
+    grid-row: 1/4;
+}
+#projects-box h1 {
+    position: absolute;
+    z-index: 1;
+    color: #EEE8DC;
+    font-size: 40px;
+    font-family: "Playfair Display SC";
+    grid-row: 2/3;
+    text-align: center;
+    margin: 40px;
+    text-shadow: 1px 1px #c26b5b;
+}
+#resume-box h1{
+    position: absolute;
+    z-index: 1;
+    color: #EEE8DC; 
+    font-size: 40px;
+    font-family: "Playfair Display SC";
+    top: 80px;
+    left: 60px;
+    text-shadow: 1px 1px black;
+}
+#about-me-box h1 {
+    position: absolute;
+    z-index: 1;
+    color: #EEE8DC;
+    margin: 0;
+    font-size: 40px;
+    font-family: "Playfair Display SC";
+    top: 20px;
+    right: 20px;
+    text-shadow: 1px 1px #89A4D2;
+    backdrop-filter: blur(3px);
+    border-radius: 20px;
+    padding: 5px;
+}
+#about-me-box img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;          
+    object-position: center right;
+}
+#about-me-box, #resume-box, #projects-box {
+    border-radius: 24px;
+    border: 2px solid white; 
+    transition: scale .1s ease-in;   
+}
+#about-me-box:hover, #resume-box:hover, #projects-box:hover {
+    scale: 1.03;
+}
+footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #89A4D2;
+    border: 2px solid white;
+}
+.social img {
+    height: 50px;
+    border-radius: 20px;
 }
 .logo-footer img{
     width: 100px;
-    border-radius: 20px;
-}
-.social img{
-    width: 50px;
     border-radius: 10px;
+    margin: 20px;
 }
-#projects-box img, #resume-box img, #about-me-box img{
-    width: 200px;
-}
-#projects-hero img {
-    width: 100%;
-}
-.projects-content img{
-    width: 50px;
+footer p {
+    font-family: "Chakra Petch";
+    color: white;
 }

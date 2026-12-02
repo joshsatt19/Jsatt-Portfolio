@@ -131,6 +131,7 @@ body {
 }
 #about-footer {
     background-color: #30364b;
+    border: 2px solid #c26b5b;
 }
 #connect-info {
     font-size: 20px;

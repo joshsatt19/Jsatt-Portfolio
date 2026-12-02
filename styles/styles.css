@@ -193,6 +193,7 @@ body {
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 1fr 1fr;
     margin-bottom: -180px; 
+    
 }
 #projects-msg {
     grid-column: 1/2;
@@ -203,16 +204,26 @@ body {
     font-family: "Playfair Display SC";
     color: #EEE8DC;
     font-style: italic;
+    z-index: 1;
 }
 #projects-hero {
     grid-column: 1/3;
     grid-row: 1/3;
 }
+#projects-hero img:hover {
+    transition: scale 3s ease-in;
+    scale: 1.006;
+}
+#projects-msg:hover {
+    transition: scale 1s ease-in;
+    scale: 1.01;
+}
 .projects-content img{
     width: 120px;
-    border: 2px solid #30364b;
+    border: 2px solid #89A4D2;
     border-radius: 10px;
-    margin: -30px;
+    margin: -20px;
+    grid-column: 1/2;
 }
 .projects-content {
     display: grid;
@@ -226,6 +237,10 @@ body {
     transition: scale .1s ease-in;
     padding-bottom: 50px;
     box-shadow: 5px 5px black;
+    position: relative;
+    opacity: 95%;
+    max-height: 100px;
+    text-shadow: 0px 1px #c26b5b;
 }
 #projects-main {
     transition: scale .1s ease-in;
@@ -233,6 +248,7 @@ body {
 .projects-content:hover {
     scale: 1.02;
     text-decoration: underline;
+    opacity: 100%;
 }
 #projects-main a{
     text-decoration: none;
@@ -241,6 +257,9 @@ body {
     grid-column: 3/5;
     font-family: "Plus Jakarta Sans";
     line-height: 1.5;
+}
+#tbd-thumbnail {
+    border: 2px solid #30364b;
 }
 
 /* Home Page CSS */
